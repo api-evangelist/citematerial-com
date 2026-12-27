@@ -64,5 +64,183 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CiteMaterial is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://citematerial.com/
+CiteMaterial is an independent platform that monitors global industrial material supply chains. It aggregates verified data on mine and plant disruptions, export controls, and other supply‑chain events from primary sources such as government filings, company disclosures, and news reports. Operated by senior engineer Polo Wong in Singapore, the service provides free, machine‑readable APIs and datasets without requiring authentication or usage fees. All records include source citations, timestamps, and evidence classes, enabling reproducible research and transparent analysis of material availability risks.
+
+**Areas:** Company · SupplyChain · Materials · Data · OpenAPI
+
+## CiteMaterial on APIs.io
+
+Everything profiled for CiteMaterial is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/citematerial-com/](https://apis.io/providers/citematerial-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (50)
+
+- [CiteMaterial Activity Methodology API](https://apis.io/apis/citematerial-com/citematerial-com-activity-methodology-api/) — The Activity Methodology API from CiteMaterial, for activity methodology.
+- [CiteMaterial Assessment Record API](https://apis.io/apis/citematerial-com/citematerial-com-assessment-record-api/) — The Assessment Record API from CiteMaterial, for assessment record.
+- [CiteMaterial Capacity History API](https://apis.io/apis/citematerial-com/citematerial-com-capacity-history-api/) — The Capacity History API from CiteMaterial, for capacity history.
+- [CiteMaterial Capacity Reality API](https://apis.io/apis/citematerial-com/citematerial-com-capacity-reality-api/) — The Capacity Reality API from CiteMaterial, for capacity reality.
+- [CiteMaterial Chokepoints API](https://apis.io/apis/citematerial-com/citematerial-com-chokepoints-api/) — The Chokepoints API from CiteMaterial, for chokepoints.
+- [CiteMaterial Collection Status API](https://apis.io/apis/citematerial-com/citematerial-com-collection-status-api/) — The Collection Status API from CiteMaterial, for collection status.
+- [CiteMaterial Companies API](https://apis.io/apis/citematerial-com/citematerial-com-companies-api/) — The Companies API from CiteMaterial, for companies.
+- [CiteMaterial Companies.slim API](https://apis.io/apis/citematerial-com/citematerial-com-companies-slim-api/) — The Companies.slim API from CiteMaterial, for companies.slim.
+- [CiteMaterial Concentration API](https://apis.io/apis/citematerial-com/citematerial-com-concentration-api/) — The Concentration API from CiteMaterial, for concentration.
+- [CiteMaterial Corporate Supply Share API](https://apis.io/apis/citematerial-com/citematerial-com-corporate-supply-share-api/) — The Corporate Supply Share API from CiteMaterial, for corporate supply share.
+- [CiteMaterial Countries API](https://apis.io/apis/citematerial-com/citematerial-com-countries-api/) — The Countries API from CiteMaterial, for countries.
+- [CiteMaterial Coverage Matrix API](https://apis.io/apis/citematerial-com/citematerial-com-coverage-matrix-api/) — The Coverage Matrix API from CiteMaterial, for coverage matrix.
+- [CiteMaterial Demand API](https://apis.io/apis/citematerial-com/citematerial-com-demand-api/) — The Demand API from CiteMaterial, for demand.
+- [CiteMaterial Dependencies API](https://apis.io/apis/citematerial-com/citematerial-com-dependencies-api/) — The Dependencies API from CiteMaterial, for dependencies.
+- [CiteMaterial Dependency Network API](https://apis.io/apis/citematerial-com/citematerial-com-dependency-network-api/) — The Dependency Network API from CiteMaterial, for dependency network.
+- [CiteMaterial Discoveries API](https://apis.io/apis/citematerial-com/citematerial-com-discoveries-api/) — The Discoveries API from CiteMaterial, for discoveries.
+- [CiteMaterial Disruptions API](https://apis.io/apis/citematerial-com/citematerial-com-disruptions-api/) — The Disruptions API from CiteMaterial, for disruptions.
+- [CiteMaterial Disruptions.slim API](https://apis.io/apis/citematerial-com/citematerial-com-disruptions-slim-api/) — The Disruptions.slim API from CiteMaterial, for disruptions.slim.
+- [CiteMaterial Evidence Disagreements API](https://apis.io/apis/citematerial-com/citematerial-com-evidence-disagreements-api/) — The Evidence Disagreements API from CiteMaterial, for evidence disagreements.
+- [CiteMaterial Facilities API](https://apis.io/apis/citematerial-com/citematerial-com-facilities-api/) — The Facilities API from CiteMaterial, for facilities.
+- [CiteMaterial Facilities.slim API](https://apis.io/apis/citematerial-com/citematerial-com-facilities-slim-api/) — The Facilities.slim API from CiteMaterial, for facilities.slim.
+- [CiteMaterial Facility Activity API](https://apis.io/apis/citematerial-com/citematerial-com-facility-activity-api/) — The Facility Activity API from CiteMaterial, for facility activity.
+- [CiteMaterial Forecast Ledger API](https://apis.io/apis/citematerial-com/citematerial-com-forecast-ledger-api/) — The Forecast Ledger API from CiteMaterial, for forecast ledger.
+- [CiteMaterial Health API](https://apis.io/apis/citematerial-com/citematerial-com-health-api/) — The Health API from CiteMaterial, for health.
+- [CiteMaterial History API](https://apis.io/apis/citematerial-com/citematerial-com-history-api/) — The History API from CiteMaterial, for history.
+- [CiteMaterial Intelligence Gap Queue API](https://apis.io/apis/citematerial-com/citematerial-com-intelligence-gap-queue-api/) — The Intelligence Gap Queue API from CiteMaterial, for intelligence gap queue.
+- [CiteMaterial Kg Aggregates API](https://apis.io/apis/citematerial-com/citematerial-com-kg-aggregates-api/) — The Kg Aggregates API from CiteMaterial, for kg aggregates.
+- [CiteMaterial Material Dna API](https://apis.io/apis/citematerial-com/citematerial-com-material-dna-api/) — The Material Dna API from CiteMaterial, for material dna.
+- [CiteMaterial Materials API](https://apis.io/apis/citematerial-com/citematerial-com-materials-api/) — The Materials API from CiteMaterial, for materials.
+- [CiteMaterial Missing Link API](https://apis.io/apis/citematerial-com/citematerial-com-missing-link-api/) — The Missing Link API from CiteMaterial, for missing link.
+- [CiteMaterial Monitoring Coverage API](https://apis.io/apis/citematerial-com/citematerial-com-monitoring-coverage-api/) — The Monitoring Coverage API from CiteMaterial, for monitoring coverage.
+- [CiteMaterial Observations API](https://apis.io/apis/citematerial-com/citematerial-com-observations-api/) — The Observations API from CiteMaterial, for observations.
+- [CiteMaterial Optimisations API](https://apis.io/apis/citematerial-com/citematerial-com-optimisations-api/) — The Optimisations API from CiteMaterial, for optimisations.
+- [CiteMaterial Platform Stats API](https://apis.io/apis/citematerial-com/citematerial-com-platform-stats-api/) — The Platform Stats API from CiteMaterial, for platform stats.
+- [CiteMaterial Products API](https://apis.io/apis/citematerial-com/citematerial-com-products-api/) — The Products API from CiteMaterial, for products.
+- [CiteMaterial Realitycheck API](https://apis.io/apis/citematerial-com/citematerial-com-realitycheck-api/) — The Realitycheck API from CiteMaterial, for realitycheck.
+- [CiteMaterial Release History API](https://apis.io/apis/citematerial-com/citematerial-com-release-history-api/) — The Release History API from CiteMaterial, for release history.
+- [CiteMaterial Research Tasks API](https://apis.io/apis/citematerial-com/citematerial-com-research-tasks-api/) — The Research Tasks API from CiteMaterial, for research tasks.
+- [CiteMaterial Risk Methodology API](https://apis.io/apis/citematerial-com/citematerial-com-risk-methodology-api/) — The Risk Methodology API from CiteMaterial, for risk methodology.
+- [CiteMaterial Simulations API](https://apis.io/apis/citematerial-com/citematerial-com-simulations-api/) — The Simulations API from CiteMaterial, for simulations.
+- [CiteMaterial Source Audit API](https://apis.io/apis/citematerial-com/citematerial-com-source-audit-api/) — The Source Audit API from CiteMaterial, for source audit.
+- [CiteMaterial Sources API](https://apis.io/apis/citematerial-com/citematerial-com-sources-api/) — The Sources API from CiteMaterial, for sources.
+- [CiteMaterial Supply Ledgers API](https://apis.io/apis/citematerial-com/citematerial-com-supply-ledgers-api/) — The Supply Ledgers API from CiteMaterial, for supply ledgers.
+- [CiteMaterial Supply Risk API](https://apis.io/apis/citematerial-com/citematerial-com-supply-risk-api/) — The Supply Risk API from CiteMaterial, for supply risk.
+- [CiteMaterial Supply Risk.slim API](https://apis.io/apis/citematerial-com/citematerial-com-supply-risk-slim-api/) — The Supply Risk.slim API from CiteMaterial, for supply risk.slim.
+- [CiteMaterial Trade Corridors API](https://apis.io/apis/citematerial-com/citematerial-com-trade-corridors-api/) — The Trade Corridors API from CiteMaterial, for trade corridors.
+- [CiteMaterial Twins API](https://apis.io/apis/citematerial-com/citematerial-com-twins-api/) — The Twins API from CiteMaterial, for twins.
+- [CiteMaterial Upcoming Risks API](https://apis.io/apis/citematerial-com/citematerial-com-upcoming-risks-api/) — The Upcoming Risks API from CiteMaterial, for upcoming risks.
+- [CiteMaterial Verification Records API](https://apis.io/apis/citematerial-com/citematerial-com-verification-records-api/) — The Verification Records API from CiteMaterial, for verification records.
+- [CiteMaterial What Changed API](https://apis.io/apis/citematerial-com/citematerial-com-what-changed-api/) — The What Changed API from CiteMaterial, for what changed.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [CiteMaterial Agentic Access](https://apis.io/agentic-access/citematerial-com/citematerial-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CapacityReality](https://apis.io/schemas/citematerial-com/citematerial-com-capacity-reality/)
+- [Dependencies](https://apis.io/schemas/citematerial-com/citematerial-com-dependencies/)
+- [DependencyNetwork](https://apis.io/schemas/citematerial-com/citematerial-com-dependency-network/)
+- [Disruptions](https://apis.io/schemas/citematerial-com/citematerial-com-disruptions/)
+- [MaterialDna](https://apis.io/schemas/citematerial-com/citematerial-com-material-dna/)
+- [MaterialProfile](https://apis.io/schemas/citematerial-com/citematerial-com-material-profile/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Citematerial Com Context](https://apis.io/jsonld/citematerial-com/citematerial-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CiteMaterial API Rules](https://apis.io/rules/citematerial-com/citematerial-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [CiteMaterial Domain Security](https://apis.io/security/citematerial-com/citematerial-com-domain-security/)
+- [CiteMaterial Vulnerability Disclosure](https://apis.io/security/citematerial-com/citematerial-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://citematerial.com/)
+- [Documentation](https://citematerial.com/developers/)
+- [Getting started](https://citematerial.com/developers/)
+- [API reference](https://citematerial.com/api/v1/openapi.json)
+- [Support](https://citematerial.com/about/)
+- [Terms of service](https://citematerial.com/terms/)
+- [Privacy policy](https://citematerial.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 50.0** — developing · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 64.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 32.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 25.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/citematerial-com/](https://apis.io/providers/citematerial-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for CiteMaterial: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/citematerial-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
